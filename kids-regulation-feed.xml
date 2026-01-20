@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Raising Regulated Kids</title>
+    <link>https://example.com/raising-regulated-kids</link>
+    <description>
+      Practical insights on children’s tantrums, emotional regulation,
+      and calm parenting strategies.
+    </description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 20 Jan 2026 10:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>Why Tantrums Are a Sign of Growth, Not Bad Behavior</title>
+      <link>https://example.com/articles/tantrums-sign-of-growth</link>
+      <guid>https://example.com/articles/tantrums-sign-of-growth</guid>
+      <pubDate>Mon, 20 Jan 2026 09:00:00 GMT</pubDate>
+      <description>
+        Tantrums are often misunderstood. Learn why emotional outbursts
+        are a normal part of brain development and how to respond calmly.
+      </description>
+    </item>
+
+    <item>
+      <title>What to Do During a Public Tantrum</title>
+      <link>https://example.com/articles/public-tantrums</link>
+      <guid>https://example.com/articles/public-tantrums</guid>
+      <pubDate>Sun, 19 Jan 2026 09:00:00 GMT</pubDate>
+      <description>
+        Simple regulation techniques parents can use when emotions
+        explode in public spaces—without shame or punishment.
+      </description>
+    </item>
+
+    <item>
+      <title>Co-Regulation: The Skill Kids Borrow From Adults</title>
+      <link>https://example.com/articles/co-regulation</link>
+      <guid>https://example.com/articles/co-regulation</guid>
+      <pubDate>Sat, 18 Jan 2026 09:00:00 GMT</pubDate>
+      <description>
+        Children learn emotional regulation through connection.
+        Discover how co-regulation works and how to practice it daily.
+      </description>
+    </item>
+
+    <item>
+      <title>Why Punishment Doesn’t Teach Emotional Control</title>
+      <link>https://example.com/articles/punishment-vs-regulation</link>
+      <guid>https://example.com/articles/punishment-vs-regulation</guid>
+      <pubDate>Fri, 17 Jan 2026 09:00:00 GMT</pubDate>
+      <description>
+        Punishment may stop behavior temporarily, but it doesn’t build
+        emotional skills. Here’s what works instead.
+      </description>
+    </item>
+
+  </channel>
+</rss>
